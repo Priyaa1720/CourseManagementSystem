@@ -1,0 +1,57 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "role": "admin",
+      "id": "101"
+    },
+    {
+      "id": "b5628cae-eca3-4cb2-abab-7cc18af0b755",
+      "username": "vidhi.buwade",
+      "email": "vidhi209.buwade@gmail.com",
+      "password": "abc",
+      "confirmPassword": "abc",
+      "role": "user"
+    },
+    {
+      "id": "e0fff791-8ec7-4c6b-9455-cf39e1a44803",
+      "username": "priya",
+      "email": "priya@gmail.com",
+      "password": "abc",
+      "confirmPassword": "abc",
+      "role": "user"
+    },
+    {
+      "id": "acd4ec17-809a-454d-bf13-2812422e3fc2",
+      "username": "vinay",
+      "email": "v@gmail.com",
+      "password": "abc",
+      "confirmPassword": "abc",
+      "role": "user"
+    }
+  ],
+  "product": [],
+  "cart": [],
+  "courses": [
+    {
+      "id": "c7e20ba3-9747-440b-b89c-38ff3d1cbee6",
+      "title": "python fullstack",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/2048px-Python-logo-notext.svg.png",
+      "price": "30000",
+      "duration": "5 ",
+      "author": "amit",
+      "desc": "This is a Python Course"
+    },
+    {
+      "id": "73eb1f94-4fb7-4648-b8ed-83d05c65af68",
+      "title": "React Full Course",
+      "image": "https://pbs.twimg.com/profile_images/1785867863191932928/EpOqfO6d_400x400.png",
+      "price": "20000",
+      "duration": "3",
+      "author": "vinay",
+      "desc": "This is a React Course"
+    }
+  ]
+}
